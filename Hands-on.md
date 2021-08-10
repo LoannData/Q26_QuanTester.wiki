@@ -34,6 +34,14 @@ Both, the historical data file(s), the trading strategy file(s) and the Q26 Back
 
 4. [Results analysis](#results-analysis)
 
+## [Package installation](#package-installation) 
+
+Let first install the Q26 QuanTester package. Open a terminal and type : 
+
+```shell
+pip install q26-quanTester
+```
+
 ## [Simulation file](#simulation-file)
 
 Let's by start building a simple simulation file header. At first you have to create a python file with the name of your choice (I will call it simulation.py to make it simple) and put it anywhere on your system. 
@@ -51,14 +59,6 @@ import datetime as dt
 import matplotlib.pyplot as plt 
 import pprint
 import copy 
-```
-
-Then, you have to specify the relative or absolute path to the Q26 Backtest System sub-folder : QuanTest. 
-
-```python  
-# Relative or absolute path to Q26_BacktestSystem folder
-backTesterModulePath = "../"            
-sys.path.append(backTesterModulePath)
 ```
 
 Now you are ready to import the different Q26 Backtest System classes. 
